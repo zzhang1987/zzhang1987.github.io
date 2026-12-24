@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>DAG Learning | Zhen Zhang</title><link>https://example.com/tags/dag-learning/</link><atom:link href="https://example.com/tags/dag-learning/index.xml" rel="self" type="application/rss+xml"/><description>DAG Learning</description><generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Thu, 26 Oct 2023 00:00:00 +0000</lastBuildDate><image><url>https://example.com/media/icon_hu_bfabd416a9ec222d.png</url><title>DAG Learning</title><link>https://example.com/tags/dag-learning/</link></image><item><title>DAG Learning</title><link>https://example.com/projects/daglearning/</link><pubDate>Thu, 26 Oct 2023 00:00:00 +0000</pubDate><guid>https://example.com/projects/daglearning/</guid><description>&lt;p&gt;Differentiable DAG learning and causal discovery. Selected works:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+— NeurIPS 2022 (
+)&lt;/li&gt;
+&lt;li&gt;
+— ICLR 2025 (
+,
+)&lt;/li&gt;
+&lt;li&gt;
+— NeurIPS 2025 (
+)&lt;/li&gt;
+&lt;li&gt;
+— NeurIPS 2026 (
+)&lt;/li&gt;
+&lt;li&gt;
+— JMLR 2026 (
+)&lt;/li&gt;
+&lt;/ul&gt;</description></item></channel></rss>
